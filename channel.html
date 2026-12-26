@@ -14,7 +14,7 @@
   <div class="wrap">
     <span id="today">湖南 · 长沙</span>
     <span class="tb-right">
-      <span>企业品牌传播与产业服务展示平台</span>
+      <span>品牌传播与产业服务展示平台</span>
       <a href="about.html" class="hide-sm">关于我们</a>
       <a href="about.html">合规说明</a>
     </span>
@@ -26,7 +26,7 @@
     <h1 class="sr-only">湖南产经纵横</h1>
     <a class="logo" href="index.html" aria-label="湖南产经纵横 首页"><img src="assets/images/logo.svg" alt="湖南产经纵横 Logo"></a>
     <div class="brand-block">
-      <p class="slogan">立足湖南 · 纵览产经 · 企业品牌传播与产业服务</p>
+      <p class="slogan">立足湖南 · 纵览产经 · 品牌传播与产业服务</p>
       <p class="en">Hunan Industry &amp; Economy Network</p>
     </div>
     <div class="search-box">
@@ -38,7 +38,7 @@
   </div>
 </header>
 
-<div class="slogan-bar">立足湖南 · 纵览产经 · 企业品牌传播与产业服务</div>
+<div class="slogan-bar">立足湖南 · 纵览产经 · 品牌传播与产业服务</div>
 
 <nav class="mainnav" aria-label="主导航">
   <ul>
@@ -57,7 +57,7 @@
 <div class="bulletin">
   <div class="wrap">
     <span class="tag">公告</span>
-    <span class="scroll-text">湖南产经纵横为企业品牌传播与产业服务展示平台（建站演示框架），全部条目均为示例占位，非真实信息；正式上线前须完成 ICP 备案与相应资质办理。</span>
+    <span class="scroll-text">湖南产经纵横为品牌传播与产业服务展示平台（建站演示框架），全部条目均为示例占位，非真实信息；正式上线前须完成 ICP 备案与相应资质办理。</span>
   </div>
 </div>
 
@@ -82,7 +82,6 @@
   <a href="#" class="active" data-f="all" onclick="return false">全部</a>
   <a href="#" data-f="top" onclick="return false">置顶</a>
   <a href="#" data-f="good" onclick="return false">精华</a>
-  <a href="#" data-f="new" onclick="return false">最新发布</a>
   <span style="margin-left:auto;color:var(--muted);font-size:11px">当前为示例排序</span>
 </div>
 
@@ -104,16 +103,6 @@
       <h3>其他栏目</h3>
       <div class="side-inner"><div class="region-tags" id="other-cats"></div></div>
     </div>
-    <div class="side-box">
-      <h3>服务直达</h3>
-      <div class="side-inner"><div class="region-tags" id="service-tags"></div></div>
-    </div>
-    <div class="side-box gold">
-      <h3>合规提示</h3>
-      <div class="side-inner notice-text">
-        湖南产经纵横本栏目仅展示<b>示例占位</b>内容，非真实信息。正式上线前须完成 ICP 备案；须按实际业务办理相应资质。
-      </div>
-    </div>
   </aside>
 </div>
 
@@ -122,20 +111,7 @@
     <div class="footer-grid">
       <div>
         <h3>湖南产经纵横</h3>
-        <p>立足湖南，纵览产经。<br>企业品牌传播与产业服务展示平台（演示框架）。</p>
-      </div>
-      <div>
-        <h3>栏目导航</h3>
-        <ul>
-          <li><a href="channel.html?cat=trends">湖湘观察</a></li>
-          <li><a href="channel.html?cat=video">宣传片</a></li>
-          <li><a href="channel.html?cat=package">宣传包</a></li>
-          <li><a href="channel.html?cat=planning">活动策划</a></li>
-          <li><a href="channel.html?cat=media">媒体发稿</a></li>
-          <li><a href="channel.html?cat=geo">GEO优化</a></li>
-          <li><a href="channel.html?cat=event">赛事中心</a></li>
-          <li><a href="about.html">关于我们</a></li>
-        </ul>
+        <p>立足湖南，纵览产经。<br>品牌传播与产业服务展示平台（演示框架）。</p>
       </div>
       <div>
         <h3>联系方式</h3>
@@ -204,13 +180,6 @@
     oc.appendChild(a);
   });
 
-  var st=document.getElementById('service-tags');
-  chs.forEach(function(c){
-    var a=document.createElement('a');
-    a.href='channel.html?cat='+c.id;a.textContent=c.name;
-    st.appendChild(a);
-  });
-
   document.querySelectorAll('.filter-bar a[data-f]').forEach(function(el){
     el.addEventListener('click',function(){
       document.querySelectorAll('.filter-bar a').forEach(function(x){x.classList.remove('active');});
@@ -219,7 +188,7 @@
       var rows=Array.prototype.slice.call(list.children);
       rows.forEach(function(row,i){
         var t=cat.topics[i];
-        var show=(f==='all')||(f==='top'&&t.top)||(f==='good'&&t.good)||(f==='new');
+        var show=(f==='all')||(f==='top'&&t.top)||(f==='good'&&t.good);
         row.style.display=show?'':'none';
       });
     });

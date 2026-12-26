@@ -226,7 +226,7 @@ a:hover{color:var(--blue)}
 
 /* ---------- footer ---------- */
 .footer{background:var(--paper);color:var(--ink-2);padding:32px 0 20px;border-top:2px solid var(--line)}
-.footer-grid{display:grid;grid-template-columns:1.2fr 1.4fr 1fr;gap:36px}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:36px}
 .footer h3{font-family:var(--font-title);font-size:14px;color:var(--ink);letter-spacing:.08em;margin-bottom:12px}
 .footer p{font-size:12px;line-height:2;color:var(--ink-2)}
 .footer ul{list-style:none;display:grid;grid-template-columns:repeat(2,1fr);gap:7px}
@@ -244,7 +244,7 @@ a:hover{color:var(--blue)}
 @media(prefers-reduced-motion:reduce){.rise{opacity:1;transform:none;animation:none}}
 
 /* ---------- focus zone (portal) ---------- */
-.focus-zone{display:grid;grid-template-columns:1.35fr 1fr;gap:14px;margin-bottom:26px}
+.focus-zone{display:grid;grid-template-columns:1fr;gap:14px;margin-bottom:26px}
 .focus-feature{
   background:var(--card);color:var(--ink);border:1px solid var(--line);border-top:3px solid var(--blue);
   padding:22px 24px;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;min-height:248px;
