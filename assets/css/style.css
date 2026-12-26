@@ -295,21 +295,25 @@ a:hover{color:var(--blue)}
 @media(max-width:1000px){
   .board-grid{grid-template-columns:repeat(2,1fr)}
   .layout,.channel-layout{grid-template-columns:1fr}
-  .search-box{width:190px}
+  .masthead .wrap{justify-content:space-between}
+  .logo{width:260px;height:62px}
+  .brand-block{display:none}
+  .search-box{width:230px}
   .focus-zone,.digest-grid{grid-template-columns:1fr}
-  .brand-block{padding-left:12px}
 }
 @media(max-width:700px){
   .wrap{padding:0 14px}
+  .topbar .wrap{height:28px}
+  .topbar .tb-right .hide-sm,.topbar .tb-right span{display:none}
+  .masthead .wrap{display:block;padding:12px 14px}
+  .logo{width:210px;height:52px;margin:0 auto}
+  .search-box{width:100%;margin-top:10px}
+  .search-box form{height:34px}
+  .slogan-bar{font-size:11px;letter-spacing:.12em;padding:8px 10px}
   .mainnav ul{padding:0 14px;justify-content:flex-start}
-  .topbar .tb-right .hide-sm{display:none}
-  .masthead .wrap{flex-wrap:wrap;gap:10px}
-  .logo{width:240px;height:56px}
-  .brand-block h1{font-size:15px}
-  .brand-block .slogan{font-size:11px}
-  .search-box{width:100%;order:3}
-  .slogan-bar{font-size:12px;letter-spacing:.22em}
-  .mainnav a{padding:9px 11px;font-size:12px}
+  .mainnav a{padding:7px 10px;font-size:12px}
+  .mainnav li:first-child a{padding-left:0}
+  .mainnav li:last-child a{padding-right:0}
   .board-grid{grid-template-columns:1fr}
   .topic-head,.topic-row{grid-template-columns:1fr 52px 52px}
   .topic-head span:nth-child(2),.topic-head span:nth-child(5),
