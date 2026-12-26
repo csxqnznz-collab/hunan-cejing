@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>栏目 — 湖南产经纵横</title>
+<meta name="description" content="湖南产经纵横服务栏目页（建站演示框架）。">
+<link rel="icon" href="assets/images/logo-mark.png" type="image/png">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span id="today">湖南 · 长沙</span>
+    <span class="tb-right">
+      <span>企业品牌传播与产业服务展示平台</span>
+      <a href="about.html" class="hide-sm">关于我们</a>
+      <a href="about.html">合规说明</a>
+    </span>
+  </div>
+</div>
+
+<header class="masthead rise">
+  <div class="wrap">
+    <h1 class="sr-only">湖南产经纵横</h1>
+    <a class="logo" href="index.html" aria-label="湖南产经纵横 首页"><img src="assets/images/logo.svg" alt="湖南产经纵横 Logo"></a>
+    <div class="brand-block">
+      <p class="slogan">立足湖南 · 纵览产经 · 企业品牌传播与产业服务</p>
+      <p class="en">Hunan Industry &amp; Economy Network</p>
+    </div>
+    <div class="search-box">
+      <form onsubmit="return false;">
+        <input type="text" placeholder="检索栏目 / 条目标题" aria-label="搜索">
+        <button type="submit">搜索</button>
+      </form>
+    </div>
+  </div>
+</header>
+
+<div class="slogan-bar">立足湖南 · 纵览产经 · 企业品牌传播与产业服务</div>
+
+<nav class="mainnav" aria-label="主导航">
+  <ul>
+    <li><a href="index.html">首页</a></li>
+    <li><a href="channel.html?cat=trends">湖湘观察</a></li>
+    <li><a href="channel.html?cat=video">宣传片</a></li>
+    <li><a href="channel.html?cat=package">宣传包</a></li>
+    <li><a href="channel.html?cat=planning">活动策划</a></li>
+    <li><a href="channel.html?cat=media">媒体发稿</a></li>
+    <li><a href="channel.html?cat=geo">GEO优化</a></li>
+    <li><a href="channel.html?cat=event">赛事中心</a></li>
+    <li><a href="about.html">关于我们</a></li>
+  </ul>
+</nav>
+
+<div class="bulletin">
+  <div class="wrap">
+    <span class="tag">公告</span>
+    <span class="scroll-text">湖南产经纵横为企业品牌传播与产业服务展示平台（建站演示框架），全部条目均为示例占位，非真实信息；正式上线前须完成 ICP 备案与相应资质办理。</span>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="crumb rise"><a href="index.html">首页</a> / <span id="crumb-cat">栏目</span></div>
+
+  <section class="cat-hero rise">
+    <div style="display:flex;align-items:center;gap:16px">
+      <div class="cat-icon" id="cat-icon">动</div>
+      <div>
+        <h1 id="cat-name">湖湘观察</h1>
+        <p class="desc" id="cat-desc">示例描述</p>
+      </div>
+    </div>
+    <div class="counts">
+      示例条目 <b id="cat-count">6</b> 条<br>服务栏目 <b>7</b> 个
+    </div>
+  </section>
+</div>
+
+<div class="filter-bar wrap" style="border-left:1px solid var(--line);border-right:1px solid var(--line)">
+  <a href="#" class="active" data-f="all" onclick="return false">全部</a>
+  <a href="#" data-f="top" onclick="return false">置顶</a>
+  <a href="#" data-f="good" onclick="return false">精华</a>
+  <a href="#" data-f="new" onclick="return false">最新发布</a>
+  <span style="margin-left:auto;color:var(--muted);font-size:11px">当前为示例排序</span>
+</div>
+
+<div class="wrap channel-layout">
+  <main class="main-col rise">
+    <div class="topic-panel">
+      <div class="topic-head"><span>标题</span><span>发布</span><span>回复</span><span>浏览</span><span>更新时间</span></div>
+      <div id="cat-list"></div>
+    </div>
+    <p style="font-size:11px;color:var(--muted);text-align:center;padding:8px 0 0">共 <span id="total-count">6</span> 条示例条目 · 演示分页，暂无更多内容</p>
+  </main>
+
+  <aside class="rise">
+    <div class="side-box">
+      <h3>热门条目</h3>
+      <div class="side-inner"><ol class="rank-list" id="hot-list"></ol></div>
+    </div>
+    <div class="side-box gold">
+      <h3>其他栏目</h3>
+      <div class="side-inner"><div class="region-tags" id="other-cats"></div></div>
+    </div>
+    <div class="side-box">
+      <h3>服务直达</h3>
+      <div class="side-inner"><div class="region-tags" id="service-tags"></div></div>
+    </div>
+    <div class="side-box gold">
+      <h3>合规提示</h3>
+      <div class="side-inner notice-text">
+        湖南产经纵横本栏目仅展示<b>示例占位</b>内容，非真实信息。正式上线前须完成 ICP 备案；须按实际业务办理相应资质。
+      </div>
+    </div>
+  </aside>
+</div>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>湖南产经纵横</h3>
+        <p>立足湖南，纵览产经。<br>企业品牌传播与产业服务展示平台（演示框架）。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="channel.html?cat=trends">湖湘观察</a></li>
+          <li><a href="channel.html?cat=video">宣传片</a></li>
+          <li><a href="channel.html?cat=package">宣传包</a></li>
+          <li><a href="channel.html?cat=planning">活动策划</a></li>
+          <li><a href="channel.html?cat=media">媒体发稿</a></li>
+          <li><a href="channel.html?cat=geo">GEO优化</a></li>
+          <li><a href="channel.html?cat=event">赛事中心</a></li>
+          <li><a href="about.html">关于我们</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系方式</h3>
+        <p>主办：湖南产经纵横文化传媒有限公司<br>联系邮箱：（待填写）<br>联系电话：（待填写）<br>地址：湖南 · 长沙（待填写）</p>
+      </div>
+    </div>
+    <div class="footer-links">
+      <a href="index.html">首页</a><a href="about.html">关于我们</a><a href="about.html">合规说明</a><a href="网站资料收集清单.html">资料收集清单</a>
+    </div>
+    <div class="disclaimer">
+      <span class="seal-mini">演示</span>湖南产经纵横为建站演示框架，所有内容均为示例占位，非真实信息。正式上线前须替换为经核实内容，完成 ICP 备案，并按实际业务办理相应资质；未取得相应资质前不得开展信息采编发布业务。本页面不构成任何投资建议。
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/data.js"></script>
+<script>
+(function(){
+  var d=new Date();
+  document.getElementById('today').textContent=
+    d.getFullYear()+'年'+(d.getMonth()+1)+'月'+d.getDate()+'日 · 湖南';
+
+  var chs=window.CJZH_CHANNELS||[];
+  var q=new URLSearchParams(location.search).get('cat')||'trends';
+  var cat=chs.filter(function(c){return c.id===q;})[0]||chs[0];
+
+  document.title=cat.name+' — 湖南产经纵横';
+  document.getElementById('crumb-cat').textContent=cat.name;
+  document.getElementById('cat-icon').textContent=cat.icon;
+  document.getElementById('cat-name').textContent=cat.name;
+  document.getElementById('cat-desc').textContent=cat.desc;
+  document.getElementById('cat-count').textContent=cat.topics.length;
+  document.getElementById('total-count').textContent=cat.topics.length;
+
+  // 主导航高亮
+  document.querySelectorAll('.mainnav a').forEach(function(a){
+    if(a.getAttribute('href')==='channel.html?cat='+cat.id) a.classList.add('active');
+  });
+
+  var list=document.getElementById('cat-list');
+  cat.topics.forEach(function(t){
+    var row=document.createElement('div');
+    row.className='topic-row';
+    var lab=t.top?'<span class="label label-top">置顶</span>':(t.good?'<span class="label label-good">精华</span>':'<span class="label label-demo">示例</span>');
+    row.innerHTML=
+      '<span class="topic-title">'+lab+'<a href="channel.html?cat='+cat.id+'">'+t.t+'</a></span>'+
+      '<span class="topic-author">'+t.a+'</span>'+
+      '<span class="topic-num"><b>'+t.r+'</b></span>'+
+      '<span class="topic-num">'+t.v+'</span>'+
+      '<span class="topic-last">'+t.l+'</span>';
+    list.appendChild(row);
+  });
+
+  var hot=document.getElementById('hot-list');
+  (window.CJZH_HOT||[]).slice(0,6).forEach(function(t,i){
+    var li=document.createElement('li');
+    li.innerHTML='<span class="rk">'+(i+1)+'</span><a href="channel.html?cat=trends">'+t+'</a>';
+    hot.appendChild(li);
+  });
+
+  var oc=document.getElementById('other-cats');
+  chs.forEach(function(c){
+    if(c.id===cat.id)return;
+    var a=document.createElement('a');
+    a.href='channel.html?cat='+c.id;a.textContent=c.name;
+    oc.appendChild(a);
+  });
+
+  var st=document.getElementById('service-tags');
+  chs.forEach(function(c){
+    var a=document.createElement('a');
+    a.href='channel.html?cat='+c.id;a.textContent=c.name;
+    st.appendChild(a);
+  });
+
+  document.querySelectorAll('.filter-bar a[data-f]').forEach(function(el){
+    el.addEventListener('click',function(){
+      document.querySelectorAll('.filter-bar a').forEach(function(x){x.classList.remove('active');});
+      el.classList.add('active');
+      var f=el.getAttribute('data-f');
+      var rows=Array.prototype.slice.call(list.children);
+      rows.forEach(function(row,i){
+        var t=cat.topics[i];
+        var show=(f==='all')||(f==='top'&&t.top)||(f==='good'&&t.good)||(f==='new');
+        row.style.display=show?'':'none';
+      });
+    });
+  });
+})();
+</script>
+</body>
+</html>

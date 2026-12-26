@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>湖南产经纵横 · 建站资料收集清单</title>
+<style>
+:root{
+  --blue:#0648ae; --blue-d:#0146ae; --blue-light:#7fa8e0; --blue-soft:#eaf1fc;
+  --paper:#ffffff; --ink:#212121; --muted:#888888; --line:#ececec;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Microsoft YaHei","PingFang SC",Arial,sans-serif;color:var(--ink);background:#f5f5f7;line-height:1.7;font-size:14px}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+
+/* 报头 */
+.masthead{background:var(--blue-d);color:#fff;border-bottom:4px solid var(--blue-light)}
+.masthead .wrap{display:flex;align-items:center;gap:16px;padding:18px 20px}
+.crest{width:52px;height:52px;border:2px solid var(--blue-light);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:serif;font-size:22px;color:var(--blue-light);flex:none}
+.masthead h1{font-family:serif;font-size:24px;letter-spacing:2px}
+.masthead p{color:var(--blue-light);font-size:12px;letter-spacing:1px;margin-top:2px}
+
+.intro{background:var(--blue-soft);border-bottom:1px solid var(--line);padding:18px 0}
+.intro .wrap{font-size:13px;color:#555555}
+.intro b{color:var(--blue-d)}
+
+/* 工具条 */
+.toolbar{position:sticky;top:0;z-index:9;background:var(--paper);border-bottom:2px solid var(--blue);box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.toolbar .wrap{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:12px 20px}
+.btn{border:1px solid var(--blue);background:var(--blue);color:#fff;padding:8px 16px;font-size:13px;cursor:pointer;border-radius:2px;font-family:inherit}
+.btn:hover{background:var(--blue-d)}
+.btn.ghost{background:transparent;color:var(--blue)}
+.btn.ghost:hover{background:var(--blue-soft)}
+.tip{font-size:12px;color:var(--muted);margin-left:auto}
+
+/* 分区 */
+.section{background:var(--paper);border:1px solid var(--line);margin:18px 0;box-shadow:0 1px 3px rgba(0,0,0,.04)}
+.sec-head{background:var(--blue);color:#fff;padding:10px 16px;display:flex;align-items:center;gap:10px}
+.sec-head .no{background:var(--blue-light);color:var(--blue-d);font-weight:bold;width:26px;height:26px;display:flex;align-items:center;justify-content:center;border-radius:50%;font-size:13px;flex:none}
+.sec-head h2{font-size:16px;font-family:serif;letter-spacing:1px}
+.sec-head .en{color:var(--blue-light);font-size:11px;letter-spacing:1px;margin-left:auto}
+.sec-body{padding:8px 16px 16px}
+
+.field{display:grid;grid-template-columns:150px 1fr;gap:12px;padding:11px 0;border-bottom:1px dashed var(--line);align-items:start}
+.field:last-child{border-bottom:none}
+.field label{font-weight:bold;font-size:13px;padding-top:7px;color:#212121}
+.field label .req{color:var(--blue)}
+.field .ctl input,.field .ctl textarea,.field .ctl select{
+  width:100%;border:1px solid #dcdcdc;background:#fff;padding:7px 10px;font-size:13px;font-family:inherit;color:var(--ink);border-radius:2px;
+}
+.field .ctl input:focus,.field .ctl textarea:focus,.field .ctl select:focus{outline:none;border-color:var(--blue-light);box-shadow:0 0 0 2px var(--blue-soft)}
+.field .ctl textarea{min-height:64px;resize:vertical}
+.hint{font-size:11px;color:var(--muted);margin-top:4px}
+.warn{background:#eaf1fc;border-left:4px solid var(--blue-light);padding:10px 14px;font-size:12px;color:#053580;margin:6px 16px 14px}
+
+/* 栏目卡片 */
+.cat-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.cat-card{border:1px solid var(--line);border-top:3px solid var(--blue-light);padding:12px}
+.cat-card h3{font-size:14px;color:var(--blue-d);margin-bottom:6px;display:flex;align-items:center;gap:8px}
+.cat-card h3 span{background:var(--blue-soft);color:var(--blue-d);width:22px;height:22px;display:inline-flex;align-items:center;justify-content:center;font-size:12px}
+.cat-card ul{margin-left:18px;font-size:12px;color:#555555}
+.cat-card li{margin:2px 0}
+
+.footer{background:var(--blue-d);color:#c9dcf7;text-align:center;padding:18px;font-size:12px;margin-top:24px}
+.footer b{color:var(--blue-light)}
+
+@media (max-width:680px){
+  .field{grid-template-columns:1fr;gap:4px}
+  .cat-grid{grid-template-columns:1fr}
+  .toolbar .tip{margin-left:0;width:100%}
+  .masthead h1{font-size:19px}
+}
+@media print{
+  body{background:#fff}
+  .toolbar{position:static;box-shadow:none}
+  .btn,.tip{display:none}
+  .section{break-inside:avoid;box-shadow:none}
+  .masthead{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+}
+</style>
+</head>
+<body>
+
+<div class="masthead">
+  <div class="wrap">
+    <div class="crest">纵横</div>
+    <div>
+      <h1>湖南产经纵横 · 建站资料收集清单</h1>
+      <p>HUNAN INDUSTRIAL &amp; ECONOMY · CONTENT COLLECTION FORM</p>
+    </div>
+  </div>
+</div>
+
+<div class="intro">
+  <div class="wrap">
+    <b>填写说明：</b>本清单用于收集网站上线所需的企业信息、联系方式与各栏目真实内容。请网站负责人逐项填写，标 <span style="color:#0648ae">*</span> 为必填项；不确定的项目可填「待定」。填完后点击顶部 <b>「复制填写内容」</b> 按钮，将结果发给建站方；也可直接打印本页存档。当前网站所有条目均为示例占位，需用真实内容替换后方可上线。
+  </div>
+</div>
+
+<div class="toolbar">
+  <div class="wrap">
+    <button class="btn" onclick="copyAll()">复制填写内容</button>
+    <button class="btn ghost" onclick="window.print()">打印本页</button>
+    <button class="btn ghost" onclick="clearAll()">清空重填</button>
+    <span class="tip" id="saveTip">填写内容自动保存在本机浏览器，刷新不丢失</span>
+  </div>
+</div>
+
+<div class="wrap" id="formArea">
+
+<!-- 1 企业主体 -->
+<div class="section">
+  <div class="sec-head"><span class="no">1</span><h2>企业主体信息</h2><span class="en">COMPANY</span></div>
+  <div class="sec-body">
+    <div class="field"><label>公司全称 <span class="req">*</span></label><div class="ctl"><input type="text" data-label="公司全称" placeholder="按营业执照准确名称填写"><div class="hint">用于页脚「主办单位」、关于我们及 ICP 备案主体</div></div></div>
+    <div class="warn">⚠ 请核对：你最初提供的名称是「湖南产经纵横传媒有限公司」，但当前网站页面写的是「湖南产经纵横<strong>文化</strong>传媒有限公司」。两者不一致，请以营业执照上的核准全称为准。</div>
+    <div class="field"><label>统一社会信用代码 <span class="req">*</span></label><div class="ctl"><input type="text" data-label="统一社会信用代码" placeholder="18 位"></div></div>
+    <div class="field"><label>法定代表人</label><div class="ctl"><input type="text" data-label="法定代表人" placeholder="姓名"></div></div>
+    <div class="field"><label>成立日期 / 注册资本</label><div class="ctl"><input type="text" data-label="成立日期/注册资本" placeholder="如：2026年X月X日 / 100万元"></div></div>
+    <div class="field"><label>注册地址 <span class="req">*</span></label><div class="ctl"><input type="text" data-label="注册地址" placeholder="营业执照登记地址"></div></div>
+    <div class="field"><label>办公地址</label><div class="ctl"><input type="text" data-label="办公地址" placeholder="如与注册地址不同请填写"></div></div>
+    <div class="field"><label>经营范围</label><div class="ctl"><textarea data-label="经营范围" placeholder="特别注明是否含「互联网信息服务」「经营电信业务」"></textarea><div class="hint">若网站涉及第三方发布或收费，经营范围需含「经营电信业务」</div></div></div>
+    <div class="field"><label>营业执照扫描件</label><div class="ctl"><input type="text" data-label="营业执照扫描件" placeholder="文件名或电子件已提供（是/否）"></div></div>
+  </div>
+</div>
+
+<!-- 2 网站信息 -->
+<div class="section">
+  <div class="sec-head"><span class="no">2</span><h2>网站基础信息</h2><span class="en">SITE INFO</span></div>
+  <div class="sec-body">
+    <div class="field"><label>网站正式名称 <span class="req">*</span></label><div class="ctl"><input type="text" data-label="网站正式名称" placeholder="ICP 备案使用的服务名称，如：产经纵横企业服务平台"></div></div>
+    <div class="field"><label>主域名 / 备用域名 <span class="req">*</span></label><div class="ctl"><input type="text" data-label="域名" placeholder="如：www.xxx.com"></div></div>
+    <div class="field"><label>网站 Logo</label><div class="ctl"><input type="text" data-label="Logo" placeholder="沿用现有罗盘 logo / 提供新文件"></div></div>
+    <div class="field"><label>网站口号 Slogan</label><div class="ctl"><input type="text" data-label="网站口号" placeholder="当前：立足湖南 · 纵览产经 · 企业品牌传播与产业服务"></div></div>
+    <div class="field"><label>英文名称</label><div class="ctl"><input type="text" data-label="英文名称" placeholder="当前：Hunan Industry & Economy Network"></div></div>
+    <div class="field"><label>网站简介 / 关键词</label><div class="ctl"><textarea data-label="网站简介" placeholder="100–200 字站点介绍，以及 5–8 个关键词"></textarea></div></div>
+  </div>
+</div>
+
+<!-- 3 联系方式 -->
+<div class="section">
+  <div class="sec-head"><span class="no">3</span><h2>联系方式</h2><span class="en">CONTACT</span></div>
+  <div class="sec-body">
+    <div class="field"><label>联系邮箱 <span class="req">*</span></label><div class="ctl"><input type="text" data-label="联系邮箱" placeholder="name@company.com"></div></div>
+    <div class="field"><label>联系电话 <span class="req">*</span></label><div class="ctl"><input type="text" data-label="联系电话" placeholder="座机或手机"></div></div>
+    <div class="field"><label>联系地址 <span class="req">*</span></label><div class="ctl"><input type="text" data-label="联系地址" placeholder="省市区 + 详细门牌"></div></div>
+    <div class="field"><label>网站负责人 / 联系人</label><div class="ctl"><input type="text" data-label="网站负责人" placeholder="姓名 + 职务"></div></div>
+    <div class="field"><label>微信公众号 / 二维码</label><div class="ctl"><input type="text" data-label="公众号" placeholder="公众号名称，二维码文件另附"></div></div>
+    <div class="field"><label>传真 / 备用邮箱</label><div class="ctl"><input type="text" data-label="传真备用" placeholder="选填"></div></div>
+  </div>
+</div>
+
+<!-- 4 备案资质 -->
+<div class="section">
+  <div class="sec-head"><span class="no">4</span><h2>备案与资质（上线必需）</h2><span class="en">COMPLIANCE</span></div>
+  <div class="sec-body">
+    <div class="warn">⚠ 未完成 ICP 备案不得上线。域名所有者须与公司全称一致，域名证书距提交日不超过 45 天，服务器须在境内；备案审核期间网站须关闭访问。</div>
+    <div class="field"><label>ICP 备案号</label><div class="ctl"><input type="text" data-label="ICP备案号" placeholder="备案成功后填写，如：湘ICP备XXXXXXXX号"></div></div>
+    <div class="field"><label>域名证书</label><div class="ctl"><input type="text" data-label="域名证书" placeholder="已提供 / 待提供（须 45 天内）"></div></div>
+    <div class="field"><label>服务器 / 主机商</label><div class="ctl"><input type="text" data-label="服务器" placeholder="服务商名称 + 服务器所在节点（须境内）"></div></div>
+    <div class="field"><label>公安备案</label><div class="ctl"><input type="text" data-label="公安备案" placeholder="上线后 30 日内办理，可填待定"></div></div>
+    <div class="field"><label>增值电信业务经营许可证</label><div class="ctl"><input type="text" data-label="ICP许可证" placeholder="无 / 办理中 / 已取得（第三方发布或收费时必须）"></div></div>
+    <div class="field"><label>其他前置审批</label><div class="ctl"><input type="text" data-label="其他前置审批" placeholder="出版、广电、文化等，如无填「无」"></div></div>
+  </div>
+</div>
+
+<!-- 5 栏目内容 -->
+<div class="section">
+  <div class="sec-head"><span class="no">5</span><h2>七大服务栏目真实内容</h2><span class="en">CONTENT</span></div>
+  <div class="sec-body">
+    <div class="warn">⚠ 当前每个栏目各有 6 条「（示例）」占位条目，须用真实内容替换。以下为各栏目需提供的字段；涉及客户案例、影像与字体素材须确认授权。</div>
+    <div class="cat-grid">
+      <div class="cat-card"><h3><span>1</span>湖湘观察</h3><ul><li>动态标题、发布时间</li><li>公开来源与引用说明</li><li>配图及授权证明</li><li>摘要（150 字以内）</li></ul></div>
+      <div class="cat-card"><h3><span>2</span>宣传片</h3><ul><li>影片名称、时长与类型</li><li>客户名称（经授权）</li><li>封面图与视频文件</li><li>脚本 / 分镜与制作说明</li></ul></div>
+      <div class="cat-card"><h3><span>3</span>宣传包</h3><ul><li>宣传包名称与配置清单</li><li>品牌视觉文件与规范</li><li>画册 / 折页源文件</li><li>字体与图片授权证明</li></ul></div>
+      <div class="cat-card"><h3><span>4</span>活动策划</h3><ul><li>活动名称、时间、地点</li><li>流程议程与主办方</li><li>现场图片与物料清单</li><li>报名 / 联系方式</li></ul></div>
+      <div class="cat-card"><h3><span>5</span>媒体发稿</h3><ul><li>稿件标题与正文</li><li>发布渠道与发布时间</li><li>发布回执 / 链接截图</li><li>来源与版权确认</li></ul></div>
+      <div class="cat-card"><h3><span>6</span>GEO优化</h3><ul><li>服务项目与适用平台</li><li>优化前后可见度数据</li><li>结构化数据 / 知识库清单</li><li>统计口径与周期</li></ul></div>
+      <div class="cat-card"><h3><span>7</span>赛事中心</h3><ul><li>赛事名称与主办单位</li><li>赛制、日程与申报条件</li><li>参赛材料与评审标准</li><li>获奖成果与授权展示</li></ul></div>
+    </div>
+    <div class="field" style="margin-top:14px"><label>首批内容交付方式</label><div class="ctl"><input type="text" data-label="首批内容交付" placeholder="如：按栏目打包发 Excel / 网盘链接"></div></div>
+  </div>
+</div>
+
+<!-- 6 关于我们 -->
+<div class="section">
+  <div class="sec-head"><span class="no">6</span><h2>「关于我们」页面文案</h2><span class="en">ABOUT</span></div>
+  <div class="sec-body">
+    <div class="field"><label>公司简介 <span class="req">*</span></label><div class="ctl"><textarea data-label="公司简介" placeholder="约 300 字：成立时间、定位、主营业务、服务对象"></textarea></div></div>
+    <div class="field"><label>团队介绍</label><div class="ctl"><textarea data-label="团队介绍" placeholder="核心成员及背景；请勿使用「总编辑」等采编类岗位头衔"></textarea></div></div>
+    <div class="field"><label>发展历程</label><div class="ctl"><textarea data-label="发展历程" placeholder="时间 + 公司自身经营里程碑，每行一条"></textarea></div></div>
+    <div class="field"><label>资质与荣誉</label><div class="ctl"><textarea data-label="资质荣誉" placeholder="选填"></textarea></div></div>
+  </div>
+</div>
+
+<!-- 7 合规授权 -->
+<div class="section">
+  <div class="sec-head"><span class="no">7</span><h2>合规与授权材料</h2><span class="en">AUTHORIZATION</span></div>
+  <div class="sec-body">
+    <div class="field"><label>客户 / 企业授权书</label><div class="ctl"><input type="text" data-label="客户授权书" placeholder="案例展示、客户 logo、名录收录的书面授权"></div></div>
+    <div class="field"><label>图片 / 字体版权</label><div class="ctl"><input type="text" data-label="图片字体版权" placeholder="确认可商用，或提供授权证明"></div></div>
+    <div class="field"><label>内容原创 / 转载授权</label><div class="ctl"><input type="text" data-label="内容授权" placeholder="转载须取得授权并注明出处"></div></div>
+    <div class="field"><label>隐私政策 / 用户协议</label><div class="ctl"><input type="text" data-label="隐私政策" placeholder="如开放注册、评论、留言或收集个人信息则必须提供"></div></div>
+    <div class="field"><label>免责声明确认</label><div class="ctl"><input type="text" data-label="免责声明" placeholder="确认使用现有免责声明 / 提供定制文本"></div></div>
+  </div>
+</div>
+
+<!-- 8 其他 -->
+<div class="section">
+  <div class="sec-head"><span class="no">8</span><h2>其他可选项</h2><span class="en">OPTIONAL</span></div>
+  <div class="sec-body">
+    <div class="field"><label>网站统计代码</label><div class="ctl"><input type="text" data-label="统计代码" placeholder="百度统计 / Google Analytics 等"></div></div>
+    <div class="field"><label>在线客服</label><div class="ctl"><input type="text" data-label="在线客服" placeholder="客服系统账号 / 链接"></div></div>
+    <div class="field"><label>社交媒体链接</label><div class="ctl"><input type="text" data-label="社交媒体" placeholder="微博、视频号等"></div></div>
+    <div class="field"><label>友情链接</label><div class="ctl"><input type="text" data-label="友情链接" placeholder="名称 + 网址"></div></div>
+  </div>
+</div>
+
+</div>
+
+<div class="footer">湖南产经纵横 · 建站资料收集清单　|　<b>请按营业执照核准信息填写，标 * 为必填</b></div>
+
+<script>
+(function(){
+  var area=document.getElementById('formArea');
+  var inputs=area.querySelectorAll('input,textarea,select');
+  var KEY='cjzh_intake_v1';
+  // 恢复
+  try{
+    var saved=JSON.parse(localStorage.getItem(KEY)||'{}');
+    inputs.forEach(function(el,i){
+      var k=el.getAttribute('data-label')||('f'+i);
+      if(saved[k]!==undefined) el.value=saved[k];
+    });
+  }catch(e){}
+  // 自动保存
+  function save(){
+    var o={};
+    inputs.forEach(function(el,i){
+      var k=el.getAttribute('data-label')||('f'+i);
+      if(el.value) o[k]=el.value;
+    });
+    try{localStorage.setItem(KEY,JSON.stringify(o));}catch(e){}
+  }
+  inputs.forEach(function(el){el.addEventListener('input',save);el.addEventListener('change',save);});
+  window.copyAll=function(){
+    var lines=['【湖南产经纵横 · 建站资料填写结果】',''];
+    var curSection='';
+    var secs=area.querySelectorAll('.section');
+    secs.forEach(function(sec){
+      var title=sec.querySelector('.sec-head h2').textContent.trim();
+      lines.push('== '+title+' ==');
+      sec.querySelectorAll('[data-label]').forEach(function(el){
+        lines.push(el.getAttribute('data-label')+'：'+(el.value.trim()||'（未填）'));
+      });
+      lines.push('');
+    });
+    var txt=lines.join('\n');
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(txt).then(function(){alert('已复制全部填写内容，可直接粘贴发给建站方。');});
+    }else{
+      var ta=document.createElement('textarea');ta.value=txt;document.body.appendChild(ta);
+      ta.select();document.execCommand('copy');document.body.removeChild(ta);
+      alert('已复制全部填写内容，可直接粘贴发给建站方。');
+    }
+  };
+  window.clearAll=function(){
+    if(!confirm('确定清空所有已填写内容吗？此操作不可撤销。')) return;
+    inputs.forEach(function(el){el.value='';});
+    try{localStorage.removeItem(KEY);}catch(e){}
+  };
+})();
+</script>
+</body>
+</html>
