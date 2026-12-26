@@ -36,9 +36,7 @@
         <input type="text" id="site-search" placeholder="检索栏目 / 条目标题" aria-label="检索栏目或条目">
         <button type="submit" id="search-btn">检索</button>
       </form>
-    </div>
-    <button class="nav-toggle" id="nav-toggle" type="button" aria-label="展开栏目导航" aria-expanded="false"><span></span><span></span><span></span></button>
-  </div>
+    </div>  </div>
 </header>
 
 <div class="slogan-bar">立足湖南 · 纵览产经 · 品牌传播与产业服务</div>
@@ -179,18 +177,10 @@
   }
   kw.addEventListener('input',applyFilter);
   document.getElementById('search-btn').addEventListener('click',applyFilter);
-  var nt=document.getElementById('nav-toggle');
-  if(nt){
-    nt.addEventListener('click',function(){
-      var open=document.body.classList.toggle('nav-open');
-      nt.setAttribute('aria-expanded',open?'true':'false');
-    });
-    document.querySelectorAll('.mainnav a').forEach(function(a){
-      a.addEventListener('click',function(){
-        document.body.classList.remove('nav-open');
-        nt.setAttribute('aria-expanded','false');
-      });
-    });
+  var si=document.getElementById('site-search');
+  if(si){
+    function syncPh(){si.placeholder=window.innerWidth<=700?'搜索':'检索栏目 / 条目标题';}
+    syncPh();window.addEventListener('resize',syncPh);
   }
   function syncPh(){
     var w=window.innerWidth<=700;

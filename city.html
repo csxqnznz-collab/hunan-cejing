@@ -31,11 +31,10 @@
     </div>
     <div class="search-box">
       <form onsubmit="return false;">
-        <input type="text" placeholder="检索栏目 / 条目标题" aria-label="搜索">
+        <input type="text" id="site-search" placeholder="检索栏目 / 条目标题" aria-label="搜索">
         <button type="submit">搜索</button>
       </form>
     </div>
-    <button class="nav-toggle" id="nav-toggle" type="button" aria-label="展开栏目导航" aria-expanded="false"><span></span><span></span><span></span></button>
   </div>
 </header>
 
@@ -104,18 +103,10 @@
   var d=new Date();
   document.getElementById('today').textContent=
     d.getFullYear()+'年'+(d.getMonth()+1)+'月'+d.getDate()+'日 · 湖南';
-  var nt=document.getElementById('nav-toggle');
-  if(nt){
-    nt.addEventListener('click',function(){
-      var open=document.body.classList.toggle('nav-open');
-      nt.setAttribute('aria-expanded',open?'true':'false');
-    });
-    document.querySelectorAll('.mainnav a').forEach(function(a){
-      a.addEventListener('click',function(){
-        document.body.classList.remove('nav-open');
-        nt.setAttribute('aria-expanded','false');
-      });
-    });
+  var si=document.getElementById('site-search');
+  if(si){
+    function syncPh(){si.placeholder=window.innerWidth<=700?'搜索':'检索栏目 / 条目标题';}
+    syncPh();window.addEventListener('resize',syncPh);
   }
   function syncPh(){
     var w=window.innerWidth<=700;
